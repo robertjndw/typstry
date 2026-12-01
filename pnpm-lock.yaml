@@ -218,8 +218,8 @@ importers:
         specifier: 0.8.0-rc3
         version: 0.8.0-rc3
       '@myriaddreamin/typst.ts':
-        specifier: 0.8.0-rc3
-        version: 0.8.0-rc3(@myriaddreamin/typst-ts-renderer@0.8.0-rc3)(@myriaddreamin/typst-ts-web-compiler@0.8.0-rc3)
+        specifier: 0.8.0-rc4
+        version: 0.8.0-rc4(@myriaddreamin/typst-ts-renderer@0.8.0-rc3)(@myriaddreamin/typst-ts-web-compiler@0.8.0-rc3)
       buffer:
         specifier: 6.0.3
         version: 6.0.3
@@ -1307,11 +1307,11 @@ packages:
   '@myriaddreamin/typst-ts-web-compiler@0.8.0-rc3':
     resolution: {integrity: sha512-akc8TlhBzldlU1DtbDvR/6ufzgJmQrZMqfYY2fCFbH7y/+h3YdmnyF+twtVqwv+g6YuFXm/Oc1wwa6cYQX4/aw==}
 
-  '@myriaddreamin/typst.ts@0.8.0-rc3':
-    resolution: {integrity: sha512-Z5SzwBRNV3a8Zz6BCdUBnAKRQj2khNM90dhwFpGkefIYiFJ5AUj/F02uoyDZmY2TvziDKEsJn0800BeF7J8mAw==}
+  '@myriaddreamin/typst.ts@0.8.0-rc4':
+    resolution: {integrity: sha512-KoH/XHrpqG3L+J5TPA9TMWmA5NIcNw2VzgSO+FdZUCLNP5ilTu6vpbpFAsYwa900r7zs8eBLjmzwvlSHeyyNng==}
     peerDependencies:
-      '@myriaddreamin/typst-ts-renderer': ^0.8.0-rc3
-      '@myriaddreamin/typst-ts-web-compiler': ^0.8.0-rc3
+      '@myriaddreamin/typst-ts-renderer': ^0.8.0-rc4
+      '@myriaddreamin/typst-ts-web-compiler': ^0.8.0-rc4
     peerDependenciesMeta:
       '@myriaddreamin/typst-ts-renderer':
         optional: true
@@ -6470,7 +6470,7 @@ snapshots:
 
   '@myriaddreamin/typst-ts-web-compiler@0.8.0-rc3': {}
 
-  '@myriaddreamin/typst.ts@0.8.0-rc3(@myriaddreamin/typst-ts-renderer@0.8.0-rc3)(@myriaddreamin/typst-ts-web-compiler@0.8.0-rc3)':
+  '@myriaddreamin/typst.ts@0.8.0-rc4(@myriaddreamin/typst-ts-renderer@0.8.0-rc3)(@myriaddreamin/typst-ts-web-compiler@0.8.0-rc3)':
     dependencies:
       idb: 7.1.1
     optionalDependencies:
