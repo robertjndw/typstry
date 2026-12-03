@@ -212,14 +212,14 @@ importers:
         specifier: 5.3.0
         version: 5.3.0
       '@myriaddreamin/typst-ts-renderer':
-        specifier: 0.8.0-rc3
-        version: 0.8.0-rc3
+        specifier: 0.8.0-rc4
+        version: 0.8.0-rc4
       '@myriaddreamin/typst-ts-web-compiler':
         specifier: 0.8.0-rc3
         version: 0.8.0-rc3
       '@myriaddreamin/typst.ts':
         specifier: 0.8.0-rc4
-        version: 0.8.0-rc4(@myriaddreamin/typst-ts-renderer@0.8.0-rc3)(@myriaddreamin/typst-ts-web-compiler@0.8.0-rc3)
+        version: 0.8.0-rc4(@myriaddreamin/typst-ts-renderer@0.8.0-rc4)(@myriaddreamin/typst-ts-web-compiler@0.8.0-rc3)
       buffer:
         specifier: 6.0.3
         version: 6.0.3
@@ -1253,8 +1253,8 @@ packages:
       '@cfworker/json-schema':
         optional: true
 
-  '@myriaddreamin/typst-ts-renderer@0.8.0-rc3':
-    resolution: {integrity: sha512-z4e5AXSnZcY00jyK3Jp/OLO1i3bbkJmEzC946KsFnIsd7PEjjttLOIrv4n+AEClQcd7trkU6d+RprioiTIsI6A==}
+  '@myriaddreamin/typst-ts-renderer@0.8.0-rc4':
+    resolution: {integrity: sha512-wQJZ1wuMTP0CmyiC1o/UCPdeaY5vtS9lTigho106f3XrsO/iYSoYXMWJXDryYzzqHNkFCtu30saDnRD8Ntw83g==}
 
   '@myriaddreamin/typst-ts-web-compiler@0.8.0-rc3':
     resolution: {integrity: sha512-akc8TlhBzldlU1DtbDvR/6ufzgJmQrZMqfYY2fCFbH7y/+h3YdmnyF+twtVqwv+g6YuFXm/Oc1wwa6cYQX4/aw==}
@@ -6387,15 +6387,15 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  '@myriaddreamin/typst-ts-renderer@0.8.0-rc3': {}
+  '@myriaddreamin/typst-ts-renderer@0.8.0-rc4': {}
 
   '@myriaddreamin/typst-ts-web-compiler@0.8.0-rc3': {}
 
-  '@myriaddreamin/typst.ts@0.8.0-rc4(@myriaddreamin/typst-ts-renderer@0.8.0-rc3)(@myriaddreamin/typst-ts-web-compiler@0.8.0-rc3)':
+  '@myriaddreamin/typst.ts@0.8.0-rc4(@myriaddreamin/typst-ts-renderer@0.8.0-rc4)(@myriaddreamin/typst-ts-web-compiler@0.8.0-rc3)':
     dependencies:
       idb: 7.1.1
     optionalDependencies:
-      '@myriaddreamin/typst-ts-renderer': 0.8.0-rc3
+      '@myriaddreamin/typst-ts-renderer': 0.8.0-rc4
       '@myriaddreamin/typst-ts-web-compiler': 0.8.0-rc3
 
   '@napi-rs/lzma-linux-x64-gnu@1.5.1':
