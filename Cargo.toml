@@ -32,7 +32,7 @@ ignore = "0.4.33"
 loro = "1.16.2"
 # 0.x: pinned exactly, the wire format must match the npm loro-protocol client.
 loro-protocol = "=0.3.0"
-notify = "8.2.0"
+notify = "9.0.0"
 notify-debouncer-full = "0.7.0"
 # openmls is 0.x and its group state format is not stable, so the whole
 # family is pinned exactly. They pull older aes-gcm, ed25519-dalek, sha2 and
