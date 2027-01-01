@@ -39,7 +39,7 @@ notify-debouncer-full = "0.8.0"
 # getrandom alongside ours, which is accepted for now.
 openmls = "=0.9.2"
 openmls_basic_credential = "=0.6.0"
-openmls_rust_crypto = "=0.6.0"
+openmls_rust_crypto = "=0.7.0"
 openmls_traits = "=0.6.0"
 tls_codec = { version = "=0.5.0", features = ["derive"] }
 # Test-only: run the binary in a pseudo terminal and read back what it drew.
