@@ -1,6 +1,6 @@
 # syntax=docker/dockerfile:1.7
 
-FROM rust:1.99-slim-trixie AS wasm-tools
+FROM rust:1.100-slim-trixie AS wasm-tools
 RUN apt-get update \
     && apt-get install -y --no-install-recommends git ca-certificates \
     && rm -rf /var/lib/apt/lists/*
@@ -65,7 +65,7 @@ ARG VITE_TYPST_FONT_BASE
 ARG VITE_TYPST_DEV_FONT_BASE
 RUN pnpm --filter web build
 
-FROM rust:1.99-slim-trixie AS chef
+FROM rust:1.100-slim-trixie AS chef
 RUN --mount=type=cache,target=/usr/local/cargo/registry \
     cargo install cargo-chef --locked --version 0.1.78
 WORKDIR /src
